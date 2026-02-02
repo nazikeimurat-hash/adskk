@@ -1,4 +1,5 @@
 package org.example.gggg;
 
-public class hhhhh {
+public class hhhhh
+{
 }
